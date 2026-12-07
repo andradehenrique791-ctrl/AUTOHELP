@@ -14,7 +14,7 @@ O AUTOHELP é um projeto de banco de dados desenvolvido para auxiliar na organiz
 1. `clientes` — cadastro de clientes.
 2. `veiculos` — cadastro de veículos.
 3. `funcionarios` — cadastro de funcionários.
-4. `servicos` — catálogo de serviços.
+4. `servicos` — catálogo de serviços oferecidos pela oficina.
 5. `agendamentos` — controle de agendamentos.
 6. `ordens_servico` — registro de ordens de serviço.
 
