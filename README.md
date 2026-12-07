@@ -2,7 +2,7 @@
 
 ## Sistema de Gerenciamento de Oficinas Mecânicas
 
-O AUTOHELP é um projeto de banco de dados desenvolvido para auxiliar na organização e no gerenciamento das atividades de oficinas mecânicas.
+O AUTOMOTIONS é um projeto de banco de dados desenvolvido para auxiliar na organização e no gerenciamento das atividades de oficinas mecânicas.
 
 ### Tecnologias utilizadas
 - PostgreSQL
