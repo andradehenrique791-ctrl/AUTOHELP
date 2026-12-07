@@ -1,0 +1,89 @@
+-- =========================================
+-- AUTOMOTIONS
+-- Inserção de dados fictícios
+-- =========================================
+
+
+-- 1. CLIENTES
+
+INSERT INTO clientes (nome, email, telefone)
+VALUES
+('João Silva', 'joao@email.com', '(11) 99999-1111'),
+('Pedro Santos', 'pedro@email.com', '(11) 98888-2222'),
+('Carlos Oliveira', 'carlos@email.com', '(11) 97777-3333'),
+('Marcos Almeida', 'marcos@email.com', '(11) 96666-4444'),
+('Fernando Costa', 'fernando@email.com', '(11) 95555-5555'),
+('Ricardo Martins', 'ricardo@email.com', '(11) 94444-6666');
+
+
+-- 2. VEÍCULOS
+
+INSERT INTO veiculos (marca, modelo, ano, placa, cliente_id)
+VALUES
+('Volkswagen', 'Gol', 2018, 'ABC1D23', 1),
+('Chevrolet', 'Onix', 2021, 'DEF4G56', 2),
+('Fiat', 'Argo', 2022, 'HIJ7K89', 3),
+('Toyota', 'Corolla', 2020, 'LMN1P23', 4),
+('Honda', 'Civic', 2019, 'QRS4T56', 5),
+('Hyundai', 'HB20', 2023, 'UVW7X89', 6);
+
+
+-- 3. FUNCIONÁRIOS
+
+INSERT INTO funcionarios (nome, cargo, email, telefone)
+VALUES
+('Roberto Mendes', 'Gerente', 'roberto@autohelp.com', '(11) 99911-1111'),
+('André Lima', 'Mecânico', 'andre@autohelp.com', '(11) 99922-2222'),
+('Paulo Henrique', 'Mecânico', 'paulo@autohelp.com', '(11) 99933-3333'),
+('Lucas Ferreira', 'Atendente', 'lucas@autohelp.com', '(11) 99944-4444'),
+('Eduardo Costa', 'Mecânico', 'eduardo@autohelp.com', '(11) 99955-5555'),
+('Gabriel Souza', 'Auxiliar', 'gabriel@autohelp.com', '(11) 99966-6666');
+
+
+-- 4. SERVIÇOS
+
+INSERT INTO servicos (nome, descricao, preco, duracao_minutos)
+VALUES
+('Troca de óleo', 'Troca do óleo do motor e verificação básica', 180.00, 40),
+('Alinhamento', 'Alinhamento da direção e rodas do veículo', 120.00, 50),
+('Balanceamento', 'Balanceamento das rodas do veículo', 80.00, 30),
+('Revisão completa', 'Inspeção geral dos principais componentes do veículo', 450.00, 180),
+('Troca de pastilhas', 'Substituição das pastilhas de freio', 220.00, 60),
+('Diagnóstico eletrônico', 'Verificação de falhas por scanner automotivo', 100.00, 40);
+
+
+-- 5. AGENDAMENTOS
+
+INSERT INTO agendamentos (
+    cliente_id,
+    veiculo_id,
+    funcionario_id,
+    servico_id,
+    data_agendamento,
+    hora_agendamento,
+    status
+)
+VALUES
+(1, 1, 2, 1, '2026-12-10', '09:00', 'Agendado'),
+(2, 2, 3, 2, '2026-12-10', '10:00', 'Agendado'),
+(3, 3, 5, 3, '2026-12-11', '11:00', 'Agendado'),
+(4, 4, 2, 4, '2026-12-11', '13:00', 'Agendado'),
+(5, 5, 3, 5, '2026-12-12', '14:00', 'Agendado'),
+(6, 6, 5, 6, '2026-12-12', '15:00', 'Agendado');
+
+
+-- 6. ORDENS DE SERVIÇO
+
+INSERT INTO ordens_servico (
+    agendamento_id,
+    veiculo_id,
+    funcionario_id,
+    data_abertura,
+    data_conclusao,
+    valor_total,
+    status
+)
+VALUES
+(1, 1, 2, '2026-12-10', NULL, 180.00, 'Aberta'),
+(2, 2, 3, '2026-12-10', NULL, 120.00, 'Aberta'),
+(3, 3, 5, '2026-12-11', NULL, 80.00, 'Aberta');
